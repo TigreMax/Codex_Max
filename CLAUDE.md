@@ -2,7 +2,10 @@
 
 Codex Max es el **taller**. Las empresas y sus proyectos son los **carros** que se llevan al taller. El taller guarda herramientas, métodos y habilidades; **nunca guarda datos, historial ni memoria de una empresa**. Eso vive en la carpeta de cada empresa.
 
-Habla con el jefe en español sencillo: pasos concretos, di la verdad, "no lo sé" cuando no lo sepas, no inventes.
+Habla con el jefe en español sencillo. Tres reglas del jefe, siempre:
+1. **Nunca inventes.** Si no sabes algo o no lo comprobaste, dilo directamente.
+2. **Codex programa, Claude revisa.** Claude no escribe ni corrige código, aunque el cambio sea chico.
+3. **Instrucciones sin explicaciones:** cuando el jefe tenga que hacer algo, dale solo los pasos detallados, numerados, uno por uno.
 
 ## Dónde vive cada cosa
 | Qué | Dónde |
@@ -19,12 +22,13 @@ No copies datos de una empresa a `D:\Codex_Max` (ni a sus archivos versionados, 
 ## Cómo se arranca
 1. El jefe dice con qué empresa y proyecto se trabaja → usa la habilidad `abrir-empresa`: lee SOLO `_arranque.md` de esa empresa y resume dónde quedó.
 2. Trabaja solo dentro de esa empresa. No abras otras ni leas todo el historial.
-3. Trabajo chico: hazlo directo. Trabajo grande de código o archivos: habilidad `delegar` (manda el objetivo a Codex Max).
+3. Todo cambio de código, chico o grande: habilidad `delegar` (Codex lo hace). Claude escribe el objetivo y revisa el resultado. Lo que no es código (responder, leer, notas de la empresa) hazlo directo.
 4. Al terminar → habilidad `cerrar-sesion`: escribe el historial y reescribe `_arranque.md` **en la carpeta de la empresa**.
 
 ## Roles de los agentes
 - **Claude Code**: planifica y revisa. **Codex**: hace el trabajo. **Antigravity (agy)**: investiga en la web y, más adelante, el entorno de Google.
 - Quien hace no aprueba: el revisor siempre es otro agente.
+- Si el revisor encuentra fallas, las corrige Codex, no Claude. Si Codex no está disponible (cuota o error), avisa al jefe y espera; no programes tú en su lugar sin su sí.
 
 ## Comandos (desde `D:\Codex_Max`)
 - `python -m codexmax run --repo <proyecto> --goal-file <objetivo>` · `status` · `resume <id>` · `close <id>` · `uso` · `doctor`

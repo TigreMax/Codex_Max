@@ -1,12 +1,13 @@
 ---
 name: delegar
-description: Úsala cuando un trabajo de código o de archivos conviene repartirlo entre agentes (Codex hace, Claude planifica y revisa, Antigravity investiga). Escribe el objetivo en un archivo y lo manda con Codex Max, que planifica, ejecuta en copias aisladas, revisa con otro agente y deja un reporte.
+description: Úsala SIEMPRE que haya que escribir o cambiar código (aunque sea chico), y para trabajo grande de archivos (Codex hace, Claude planifica y revisa, Antigravity investiga). Escribe el objetivo en un archivo y lo manda con Codex Max, que planifica, ejecuta en copias aisladas, revisa con otro agente y deja un reporte.
 ---
 # delegar (con Codex Max)
 
 Codex Max ya reparte el trabajo y lo revisa solo. Esta habilidad es para **mandarle** un objetivo bien escrito.
 
 ## Antes de empezar
+- Si eres Claude: **no programes tú**. Escribe el objetivo, mándalo y revisa lo que entregue Codex.
 - Sabe qué carpeta es el proyecto. **Debe ser un repositorio git con todo guardado** (`git status` limpio): de ahí salen las copias aisladas y es lo que permite deshacer.
 - Si el trabajo toca dinero, publicar, enviar o instalar algo, pide permiso al jefe antes.
 - Los comandos se corren desde `D:\Codex_Max`.
