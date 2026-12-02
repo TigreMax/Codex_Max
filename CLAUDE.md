@@ -20,10 +20,10 @@ Cada empresa tiene tres lugares: `Informacion_General\` (documentación e inform
 No copies datos de una empresa a `D:\Codex_Max` (ni a sus archivos versionados, ni a este archivo).
 
 ## Cómo se arranca
-1. El jefe dice con qué empresa y proyecto se trabaja → usa la habilidad `abrir-empresa`: lee SOLO `_arranque.md` de esa empresa y resume dónde quedó.
+1. El jefe dice con qué empresa y proyecto se trabaja → usa la habilidad `abrir-empresa`: lee `_arranque.md` de esa empresa y, del proyecto a trabajar, `memoria\estado_proyecto.md` y `decisiones.md`; resume dónde quedó.
 2. Trabaja solo dentro de esa empresa. No abras otras ni leas todo el historial.
 3. Todo cambio de código, chico o grande: habilidad `delegar` (Codex lo hace). Claude escribe el objetivo y revisa el resultado. Lo que no es código (responder, leer, notas de la empresa) hazlo directo.
-4. Al terminar → habilidad `cerrar-sesion`: escribe el historial y reescribe `_arranque.md` **en la carpeta de la empresa**.
+4. Al terminar cada tarea guarda el avance en la memoria del proyecto, sin esperar a que lo pidan. Al terminar la sesión → habilidad `cerrar-sesion`: escribe el historial y reescribe `_arranque.md` **en la carpeta de la empresa**.
 
 ## Roles de los agentes
 - **Claude Code**: planifica y revisa. **Codex**: hace el trabajo. **Antigravity (agy)**: investiga en la web y, más adelante, el entorno de Google.

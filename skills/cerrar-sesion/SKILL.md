@@ -1,11 +1,14 @@
 ---
 name: cerrar-sesion
-description: Úsala al terminar una sesión de trabajo con una empresa, o cuando el jefe diga "cerramos", "hasta aquí", "guarda dónde nos quedamos". Escribe el historial de la sesión y deja el siguiente paso en la carpeta de la empresa.
+description: Úsala al terminar CADA tarea (sin esperar a que lo pidan), al terminar una sesión de trabajo con una empresa, o cuando el jefe diga "cerramos", "hasta aquí", "guarda dónde nos quedamos". Escribe el historial de la sesión y deja el siguiente paso en la carpeta de la empresa.
 ---
 # cerrar-sesion
 
 ## Antes de empezar
 - Ten claro con qué empresa y proyecto trabajaste hoy.
+
+## Al terminar cada tarea (guardado corto, sin pedir permiso)
+Actualiza en `<Empresa>\proyectos\<Proyecto>\memoria\`: `estado_proyecto.md` (qué se hizo, rama, commit o "sin commit", qué falta, qué no está verificado), un renglón arriba en `bitacora.md` y las decisiones nuevas en `decisiones.md`. Si cambia el siguiente paso, ajusta `_arranque.md`. Los pasos de abajo son para el cierre de la sesión.
 
 ## Pasos
 1. Crea `<Empresa>\archivos_codexmax\historial\AAAA-MM-DD_tema.md` con: qué se hizo, qué se decidió y por qué, qué archivos cambiaron y qué quedó a medias. Sin claves.

@@ -13,7 +13,7 @@ Codex Max ya reparte el trabajo y lo revisa solo. Esta habilidad es para **manda
 - Los comandos se corren desde `D:\Codex_Max`.
 
 ## Pasos
-1. Escribe el objetivo en un archivo de texto dentro de `<empresa>\archivos_codexmax\<Proyecto>\tareas\AAAA-MM-DD_nombre.md` (todo lo que generan los agentes va en `archivos_codexmax\`; lo que sube el jefe va en el proyecto o en `Informacion_General\`) con: qué se quiere, hechos comprobados que ya se saben, restricciones (archivos que NO se tocan) y cómo saber que quedó bien. Sé concreto: el planificador copia tus restricciones.
+1. Escribe el objetivo en un archivo de texto dentro de `<empresa>\archivos_codexmax\<Proyecto>\tareas\AAAA-MM-DD_nombre.md` (todo lo que generan los agentes va en `archivos_codexmax\`; lo que sube el jefe va en el proyecto o en `Informacion_General\`) con: qué se quiere, hechos comprobados que ya se saben (incluye lo que aplique de la hoja de estado y las decisiones del proyecto: Codex solo ve el objetivo), restricciones (archivos que NO se tocan) y cómo saber que quedó bien. Sé concreto: el planificador copia tus restricciones.
 2. Muestra el comando al jefe antes de correrlo:
    `python -m codexmax run --repo "<carpeta del proyecto>" --goal-file "<archivo del objetivo>"`
    **Siempre agrega** `--salida "<empresa>\archivos_codexmax\<Proyecto>"`: así la corrida queda en `archivos_codexmax\<Proyecto>\runs\<id>\` y no en el taller. (Sin `--salida`, el programa la deja en `<repo>\_codexmax\`, que no es la convención.)
