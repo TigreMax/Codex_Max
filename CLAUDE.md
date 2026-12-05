@@ -48,6 +48,7 @@ No copies datos de una empresa a `D:\Codex_Max` (ni a sus archivos versionados, 
 | `biblioteca-ciberseguridad` | 800+ habilidades de seguridad, solo defensiva y con autorización |
 | `nueva-habilidad` | Crear una habilidad nueva en `skills\` |
 | `comprobar-codexmax` | Verificar que el taller está bien instalado |
+| `agency-machine` | Video y piezas de marketing con Agency Machine (programa aparte en `D:\Agency-Machine`) |
 
 ## Reglas que no se rompen
 - Nunca `git push` ni publicar, enviar, pagar o borrar sin el sí del jefe. Nada va a producción sin su sí.
